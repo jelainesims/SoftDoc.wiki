@@ -16,6 +16,12 @@ Information type table with descriptions below.
 
 ### Longer title for link location
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=6_5FnCLLYoA"> 
+		<img src="https://img.youtube.com/vi/6_5FnCLLYoA/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 Welcome to the SoftDoc wiki!
 
 [jelaine.sims@yahoo.com](mailto:jelaine.sims@yahoo.com)
