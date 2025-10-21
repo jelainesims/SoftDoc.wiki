@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#Longer-title-for-link-location)
+
 # Heading 1
 
 Information type table with descriptions below.
@@ -10,8 +14,8 @@ Information type table with descriptions below.
 
 ## Heading 2
 
-### Heading 3
-
-#### Heading 4
+### Longer title for link location
 
 Welcome to the SoftDoc wiki!
+
+[jelaine.sims@yahoo.com](mailto:jelaine.sims@yahoo.com)
