@@ -1,3 +1,13 @@
+# Table of Contents
+1. [Making a spelt flour sourdough starter](#Making-a-spelt-flour-sourdough-starter)
+2. [Preparing Starter](#Preparing-Starter)
+3. [Day 1: Starting Starter](#Day-1-Starting-Starter)
+4. [Day 1-2: Feeding Starter](#Day-1-2-Feeding-Starter)
+5. [Day 3-4: Starter Gestation Period](#Day-3-4-Starter-Gestation-Period)
+6. [Day 4-5: Are We There Yet?](#Day-4-5-Are-We-There-Yet?)
+7. [Things You Will Not Panic About](#Things-You-Will-Not-Panic-About)
+8. [FAQs](#FAQs)
+
 ## Making a spelt flour sourdough starter
 
 The joy of sourdough made with any flour is what happens before it even becomes dough. It's the fermentation. The...sour...of sourdough. When you want to use a higher protein flour for starter (the fermented part of sourdough), for example, spelt, the process will take slightly longer, but will end with the same results.
@@ -35,7 +45,7 @@ Close the container (if a twist cap [e.g., mason jar], close just enough without
 ## Day 3-4: Starter Gestation Period
 With spelt or other higher protein flours, this is where you'll question why you didn't use all-purpose, but it's fermenting. Take a fork and stir it vigorously, aerating it shortly. You may notice smaller bubbles forming. Feed it once, then set aside for 24 hours.
 
-## Day 4-5: Are we there yet?
+## Day 4-5: Are We There Yet?
 Take a fork and stir it again. Today you may see more bubbles, some larger than yesterday, forming, now with a slight acetone aroma. That's the smell of fermentation. If your temperatures are warmer, you may also have a whitish foam over the top, meaning the yeasts of the flour are hungry. You can feed it and set it aside another day (or put it in the fridge), or you can feed it, set it aside a few hours, then begin a loaf of bread.
 
 ## Things You Will Not Panic About
