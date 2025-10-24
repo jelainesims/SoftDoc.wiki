@@ -55,6 +55,38 @@ Navigate with the up and down arrow buttons to the desired menu item of the foll
 2. **Erase codes** – Erases the memory of the codes post-repairs
 3. **View Freeze Frame** – Displays DTC freeze frame of:
 
+| Freeze Frame Reading | Description |
+---|---
+|CODES | Codes read|
+|FUELSYS | Fuel systems|
+|LOAD (%) | Load percentage|
+|ETC% | Electronic Throttle Control|
+|SHRTFT1% | Short fuel trim 1 percentage|
+|SHRTFT2% | Short fuel trim 2 percentage|
+|LONGFT1% | Long fuel trim 1 percentage|
+|LONGFT2% | Long fuel trim 2 percentage|
+|MAP (kPa) | Manifold Absolute Pressure|
+|RPM (/min) | Revolutions Per Minute|
+|VSS (km/h) | Vehicle Speed Sensor|
+|SPARKADV | Ignition Timing Advance|
+|IAT (celsius) | Intake Air Temperature sensor|
+|TP% | Throttle Position percentage|
+|Runtime(sec) | Vehicle's runtime since engine start|
+|EVAP% | Evaporative Emission Control System percentage|
+|FLI% | Fuel Level Indicator percentage|
+|EVAP VP (Pa) | Evaporative Emission Control System vapor pressure|
+|BARO (kPa) | Barometric pressure|
+|VPWR (v) | Vehicle Power (or battery voltage)|
+|LOAD_ABS (%) | Absolute load percentage|
+|EQ RAT | Command Equivalence Ratio|
+|TP_R(%) | Relative Throttle Position|
+|AAT (celsius) | Ambient Air Temperature|
+|TP_B% | Absolute Throttle Position B|
+|APP_D% | Accelerator Pedal Position D|
+|AAP_E% | Accelerator Pedal Position E|
+|TAC_PCT% | Commanded Throttle Actuator Control|
+
+
 4. **I/M Readiness **– readings since DTC codes were cleared, and the drive cycle since the engine has been turned in the ON position.
 
 5. **Vehicle Information**
