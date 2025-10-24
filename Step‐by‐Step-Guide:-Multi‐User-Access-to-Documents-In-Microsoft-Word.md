@@ -58,9 +58,35 @@ The Grant access box will appear.
 Input the name, group, or email address to the "Name, group, or email" line and add an optional message. To not notify the access granted, unclick the blue checked box, "Notify people." To send the notification with access, leave the box checked.
 
 **_How access levels affect the owner/user_**
+
 Document users with limited access will see their level of access by clicking the drop-down menu and hovering their mouse over each of the three levels. The document owner will automatically have access to Edit, Review, and View. however, clicking one will show the limitations of each, with the ability to deactivate by returning to the "Editing" level.
 
 <img width="404" height="246" alt="access option hovere" src="https://github.com/user-attachments/assets/8f7d9cdb-c7dd-4fc9-9f8e-7eb34dfeb434" />
 
 If each level highlights when hovered over equally, the user can toggle between all three accesses.  However, when not the owner of the original document, or access has been relinquished, some levels may not highlight to indicate access when hovered by the mouse.
 
+## How to Share Documents with Contributors
+To share document with contributors, click the blue share button in the top right corner of the window to expand the drop-down menu. The owner has the option to Share, Copy the document link, or Manage Access.
+
+Click "Share."
+
+<img width="400" height="305" alt="circle share" src="https://github.com/user-attachments/assets/c6ff6863-fc4d-4d6c-84f4-656350ca9d44" />
+
+The dialogue box below should appear:
+
+<img width="476" height="314" alt="share box" src="https://github.com/user-attachments/assets/978654d6-a3c7-42d8-b024-917cbca28590" />
+
+Add a name, group, or email in the first text box. In the next box to the right, click the arrow to choose access levels to grant to the inserted name, group, or email. Three options will appear:
+
+1. Can edit: The name, group, or email can make any changes to the document.
+2. Can view: The name, group, or email can see the document but make no changes.
+3. Can't download: The name, group, or email can see the document in a URL window but not edit, download, or save a copy to their hard drive.
+4. Can review: The name, group, or email can suggest changes and leave comments in the document.
+
+<img width="462" height="304" alt="can edit view DL" src="https://github.com/user-attachments/assets/799a5374-d375-434f-81a4-a7fe412ef474" />
+<img width="456" height="292" alt="cant view edit DL" src="https://github.com/user-attachments/assets/c4440d1a-5bd6-4863-ba7c-cd4ff2669766" />
+
+Once the access level is chosen, a message can be added.
+then click, "Send."
+
+<img width="400" height="250" alt="circle send" src="https://github.com/user-attachments/assets/5c939eb8-e727-451d-a405-7cac9e763153" />
