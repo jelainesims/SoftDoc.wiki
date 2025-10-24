@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 1. [Multi-User Access to Documents in Microsoft Word](#Multi-User-Access-to-Documents-in-Microsoft-Word)
 2. [Document Access Levels](#Document-Access-Levels)
 3. [How to Manage Document Access](#How-to-Manage-Document-Access)
@@ -14,13 +14,13 @@
 13. [Add a new comment](#Add-a-new-comment)
 14. [Saving a Document Offline](#Saving-a-Document-Offline)
 
-## Document Access Levels
+# Document Access Levels
 The owner of the document (originator) can share document access to any document to:
 1. Edit
 2. Review
 3. View
 
-### How to Manage Document Access
+## How to Manage Document Access
 Documents can be shared with anyone the owner gives access to, and access levels are managed by the owner through the Share drop-down menu (top right corner of the Word window).
 
 Click the blue "Share" button to expand the drop-down menu, and click, "Manage Access."
@@ -90,3 +90,57 @@ Once the access level is chosen, a message can be added.
 then click, "Send."
 
 <img width="400" height="250" alt="circle send" src="https://github.com/user-attachments/assets/5c939eb8-e727-451d-a405-7cac9e763153" />
+
+### Copy Link Access
+If a contributor had been given access but needs a link, return to the Share drop-down menu. Click "Share" to expand the menu, then click "Copy Link."
+
+<img width="500" height="250" alt="circle copy link" src="https://github.com/user-attachments/assets/393c98c2-8675-4615-8010-1e46b9baf9e9" />
+
+
+The link will automatically be copied, and this box will appear:
+
+<img width="472" height="100" alt="link copied" src="https://github.com/user-attachments/assets/306aa5f1-8aa0-414b-9648-dcd108596df0" />
+
+The link can be pasted in an outside email message, document, instant message, or any place the owner needs to send link access.
+
+# Once Access has been Granted to Contributors
+## Editing Documents Offline
+With Edit access, documents can be edited offline by all contributors at any point.
+
+### Add a new comment
+If any contributors have comments to another contributor, right click the area in the content for the box to populate or click Insert>New Comment on the Ribbon.
+
+* <img width="144" height="96" alt="new comment icon" src="https://github.com/user-attachments/assets/a1e74fe6-61c7-4fc8-b43d-76653411d26c" />
+
+* <img width="410" height="428" alt="new comment on ribbon" src="https://github.com/user-attachments/assets/571c59cf-0f36-4284-9250-431c4210b491" />
+
+* <img width="624" height="84" alt="new comment on ribbon 2" src="https://github.com/user-attachments/assets/81bdb5b6-3781-4136-ba88-83a3a25f35a2" />
+
+To direct a comment to a contributor, open a new comment text box.
+
+<img width="312" height="160" alt="new comment text" src="https://github.com/user-attachments/assets/6c8fdc6b-7111-4342-bb8e-b735e7cd883a" />
+
+Type "@" followed by the name of the contributor.
+
+<img width="222" height="251" alt="blurred contribs" src="https://github.com/user-attachments/assets/a2a508f2-118d-4bf9-88a7-5442f83d5753" />
+
+Click the individual name(s) of the contributor(s) to add in the note. When complete, click the paper plane icon button to "Send."
+
+<img width="280" height="180" alt="comment send button" src="https://github.com/user-attachments/assets/a6ae15b3-ff2a-4811-8147-a5a6c7dd4d1f" />
+
+Word will send an email notification to the contributor that they have a new comment to view/resolve. If the contributor has access, they will be able to access the document and comment immediately. If not, the owner or any contributors with access and ability to grant access will need to add the new contributor with the required access level.
+
+_Note: Not all comments require direction to a contributor, but no one will receive any notification of comments without adding a contributor to be notified._
+
+## Saving a Document Offline
+When open in SharePoint, the document is automatically saved and updated. However, it will not be updated when saved as an offline, downloaded copy without being uploaded to SharePoint (through the same steps as "How To Share Documents With Contributors.")
+
+To download a copy, click File > Save As > Download a copy.
+
+To download a copy as a PDF, click File > Save As > Download as PDF.
+
+<img width="624" height="474" alt="save as" src="https://github.com/user-attachments/assets/b1a801ec-35b4-4c3e-9d02-3dc1ee8d6857" />
+
+To save different versions of an offline copy, when the document is updated, download each time with each version name.
+
+Do not change the name of the original document in SharePoint with multiple contributors without saving any needed prior versions offline. Offline versions can be worked on simultaneously but will need to be uploaded to SharePoint to have all edits seen and managed by all contributors.
