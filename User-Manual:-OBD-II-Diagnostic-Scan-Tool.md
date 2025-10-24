@@ -51,22 +51,24 @@ Consult the Table of Contents to determine which section contains the informatio
 
 Navigate with the up and down arrow buttons to the desired menu item of the following:
 
-**Read codes** – Read all codes returned from the PCM
-**Erase codes** – Erases the memory of the codes post-repairs
-**View Freeze Frame** – Displays DTC freeze frame of:
+1. **Read codes** – Read all codes returned from the PCM
+2. **Erase codes** – Erases the memory of the codes post-repairs
+3. **View Freeze Frame** – Displays DTC freeze frame of:
 
+4. **I/M Readiness **– readings since DTC codes were cleared, and the drive cycle since the engine has been turned in the ON position.
 
-**I/M Readiness **– readings since DTC codes were cleared, and the drive cycle since the engine has been turned in the ON position.
+5. **Vehicle Information**
+> * VIN#
+> * Calibration ID
+> * Calibration Verification # (CVN)
 
-**Vehicle Information**
-> i. VIN#
-> ii. Calibration ID
-> iii. Calibration Verification # (CVN)
-**Data Stream** – Displays all data readings from the PCM including but not limited to all freeze frame information and detailed engine and performance information
-**RealTime Curve** – See RealTime curve section below
+6. **Data Stream** – Displays all data readings from the PCM including but not limited to all freeze frame information and detailed engine and performance information
+7. **RealTime Curve** – See RealTime curve section below
 
 **Step 3:** To read codes, select “Read Codes.” A right pointed arrow icon will already be highlighted next to this option. Press “OK.”\
+
 **Step 4:** The System Status screen will appear. Navigate with the up or down arrows to the desired results to view.\
+
 **Step 5:** To see any codes found, press the down arrow to the “Codes Found” option and select, “OK.” This will display all codes found in your vehicle’s PCM.
 
 To navigate out of the Engine Code reading menu, press the back button. It will display the Exit Test prompt, “Exit OBDII test! Are you sure?” The YES box will be illuminated. If YES, press the back button again. If NO, press the down arrow button, and press “OK.”
@@ -100,16 +102,17 @@ To lookup the vehicle VIN number, press the “VIN” button. The VIN number scr
 To set up your scan tool, navigate to the gear icon on the home screen. Press “OK.”
 
 The System Setup screen will appear. Navigate the menu with the up and down arrow buttons through three options:
+
 1. Language – To change the language the tool is programmed to display.
-> a. English
-> b. Spanish
-> c. Deutsch
-> d. Dutch
-> e. French
+> a. English\
+> b. Spanish\
+> c. Deutsch\
+> d. Dutch\
+> e. French\
 > f. Italian
 
 2. Unit of measure – To change the measurement units the tool is programmed to display.
-> a. Imperial
+> a. Imperial\
 > b. Metric
 
 3. Contrast – To adjust the visibility of the tool’s screen display.
