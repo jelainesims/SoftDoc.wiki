@@ -15,7 +15,6 @@
 14. [VIN Number lookup](#VIN-number-lookup)
 15. [Scan Tool System Setup](#Scan-Tool-System-Setup)
 16. [Troubleshooting/FAQs](#Troubleshooting/FAQs)
-17. [Bibliography](#Bibliography)
 
 # Warnings/Hazards
 This diagnostic tool is designed for vehicle use only in dry climates. If your diagnostic tool or vehicle have been submerged, do not use the Scan Tool. Unplug from the vehicle’s diagnostic link connector (DLC) when not in use. Do not operate Scan Tool if cord, plug, or dock are damaged in any manner. This Scan Tool is not intended for use on aquatic vehicles. This Scan Tool will not diagnose certain mechanical systems without codes stored in the vehicle’s powertrain control module (PCM) (e.g., oil service light, airbag, anti-lock braking system (ABS), steering and front-end components, suspension parts including struts and shock absorbers, battery failure, inaccurate fuel use, tire gauge reading, etc.)
@@ -40,9 +39,38 @@ Consult the Table of Contents to determine which section contains the informatio
 * PID – Parameter ID
 
 # Technical Description
+This professional OBD II Scan Tool is designed to access the data streams of your vehicle’s computer systems to read a number of diagnostic results. It is primarily capable of reading and clearing powertrain control module trouble codes, emissions codes and testing, and reading for the vehicle identification number. Codes are returned by both code number and name (e.g., “P0303 – Cylinder 3 misfire detected”) however it will not read the code in full (P “Powertrain” + 03 “Cylinder Misfire” + 03 “Cylinder Three”). It is advised to lookup the code(s) that return for more in-depth descriptions for your specific vehicle year, make, and model, or to record and take them to your trusted mechanic or service shop.
+
+This multifunctional tool also employs readings on vehicle information, real-time curve, engine coolant temperature, live data flow, vehicle speed information, load value calculation, and engine speed.
+
+This OBD II Scan Tool is compatible with most 1996 US-based, 2000 EU-based and Asian cars, and modern OBD II and CAN domestic or import vehicles. It supports six languages: English, German, Dutch, French, Spanish, Italian.
+
 ## Specifications
+* Dimensions: 2.75"L x 0.91"W x 6.02"H
+* LCD Display: 128x64 pixel resolution with acrylic screen protecting cover, white backlight, and contrast adjustment
+* Six (6) silicone buttons
+* DLC connector plug with 2.5ft long cable made with thick flexible insulator
+* Does not require battery (uses vehicle battery power to operate)
+* Color: body: yellow and black, cord: black
+
 ## Description of Operations Panel
+* LCD Display
+* Vehicle ID Number Check
+* Confirm
+* Scroll up/down
+* Return
+* DTC Code Lookup
+* DLC 16-pin trapezoidal plug
+
+
 ## Assembly/Use
+1. Locate the diagnostic link connector (DLC) dock.
+2. Turn the engine to the RUN position.
+3. Plug in tool in DLC connector dock (usually located beneath the steering column of your vehicle).
+> _Note: You may notice that plugging in the DLC connector dock prior to starting the ignition will still power the Scan Tool. However, the Scan Tool will not read any information until the engine is in the ON position._
+4. The Scan Tool will turn in the ON position automatically.
+5. Navigate to the meter reading of choice.
+
 ### Meter reading options
 #### Engine code reading
 **Step 1:** Navigate to the engine icon on the screen with either the up or down arrow buttons. Press “OK.”
@@ -199,4 +227,4 @@ No. This Scan Tool will not diagnose certain mechanical systems without codes st
 
 _**Can I use my Scan Tool on my boat, jet ski, ATV, etc.?**_
 No. This OBD II Scan Tool is designed for vehicle use only. It is only compatible with most 1996 US-based, 2000 EU-based and Asian cars, and modern OBD II and CAN domestic or import vehicles.
-### Bibliography
+
