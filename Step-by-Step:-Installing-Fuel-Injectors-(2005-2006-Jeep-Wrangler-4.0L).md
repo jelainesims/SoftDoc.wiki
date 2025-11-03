@@ -1,3 +1,5 @@
+> _This step by step guide is for portfolio purposes only and is not for profit. Original source material is not under author ownership._
+
 ## Tools needed:
 * Flathead screwdriver
 * 3/8" Fuel line removal tool
@@ -155,6 +157,5 @@ Clean the intake area around the injector ports.
 
 
 _Source video: [How to Replace Fuel Injectors on 2005 & 2006 Jeep Wrangler 4.0](https://www.youtube.com/watch?v=XDNDOdrXtrg&list=PLazwzbciF4QX3FmE2Ywjt0B19mgI-1_pd&index=3)_
-> _This step by step guide is for portfolio purposes only and is not for profit. Original source material is not under author ownership._
 
 
